@@ -51,3 +51,7 @@ Full source paths are under `app/src/main/`.
 
 **Minimum Android version:** Android 8.0 (API 26).
 
+## Author
+
+**Sathyashyam**
+
