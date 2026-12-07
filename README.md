@@ -13,7 +13,7 @@ A simple, lightweight Android app that extracts captions from YouTube videos. No
 - **Choose captions:** Select manual, auto-generated, or translated English captions when available.
 - **Timestamps:** Show or hide timestamps instantly.
 - **Export:** Copy, save as a `.txt` file, or share the transcript.
-- **Small APK:** Release build uses R8 shrinking. Expected size: around 3–5 MB.
+- **Small APK:** Release build uses R8 shrinking. Size: 2 MB.
 
 ## Tech Used
 
