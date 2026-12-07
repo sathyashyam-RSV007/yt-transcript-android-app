@@ -1,0 +1,23 @@
+﻿# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.dm
+
+# Build and cache directories
+build/
+app/build/
+app/release/
+.gradle/
+.kotlin/
+
+# Local configuration & IDE files
+local.properties
+.idea/
+*.iml
+
+# Signing keys & temporary dumps
+*.jks
+*.keystore
+file-structure.txt
