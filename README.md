@@ -4,8 +4,6 @@ A simple, lightweight Android app that extracts captions from YouTube videos. No
 
 ## Preview
 
-Add your mobile screenshot to `screenshots/yt-transcript.png`.
-
 ![YT Transcript app screenshot](screenshots/app-ui.png)
 
 ## Features
